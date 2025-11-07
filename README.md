@@ -51,6 +51,22 @@ python run_grpc_server.py
 
 The server will start on port `50051`.
 
+### 6. Expose server with Ngrok (for mobile testing)
+
+To expose your local gRPC server to the internet (useful for testing with mobile devices):
+
+**Install Ngrok globally:**
+```bash
+npm install -g ngrok
+```
+
+**In a different terminal, expose the gRPC server:**
+```bash
+ngrok http --app-protocol=http2 50051
+```
+
+Ngrok will provide you with a public URL (e.g., `https://xxxx.ngrok-free.app`) that you can use to connect from your mobile app or external clients.
+
 ## Project Structure
 
 ```
